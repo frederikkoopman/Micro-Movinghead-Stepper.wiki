@@ -31,7 +31,7 @@ Electronics
     4x 20cm 0.2mm^2 flexible wire in the colors black, red, green and blue
     4x 10cm 0.2mm^2  flexible wire in the colors black, red, green, yellow
     2x 18cm  0.2mm^2 flexible wire in the colors black, yellow
-    2x 18cm  0.2mm^2 flexible wire in the colors black, blue
+    2x 10cm  0.2mm^2 flexible wire in the colors black, blue
     3x 10cm  0.2mm^2 flexible wire in the colors black, red, green
     2x 1*2 NSR female pinheader
     2x 1*3 NSR female pinheader
