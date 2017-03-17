@@ -6,4 +6,5 @@ Electronic
 Software
 * Add a stand-alone program
 * Master-slave possibility in stand-alone mode
+* Looking into faster movement by using [accelstepper library](http://www.airspayce.com/mikem/arduino/AccelStepper/)
 
