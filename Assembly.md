@@ -30,7 +30,7 @@ As an option you can put a small amount of superglue, epoxy or any other hard gl
 ### Assemble the head
 Place the lens in the head from the inside. Thread the wires from the led through arclike hole and place the led with heatsink on top. Fix using a single M2x30 bolt with nut. Do mind the hole with the hexagon is for the nut. The result should look like this:
 
-![](https://github.com/frederikkoopman/Micro-Movinghead/blob/master/Wiki/images/Head.jpg?raw=true)
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/head.jpg?raw=true)
 
 Next glue the lens in the ledlensholder. Now get the led wires through the yoke_wireside, this is easiest when done one by one and the end is pre bent. Then get the wires through the yoke_servoside and into the mainbody_upperpart, again one by one is the easiest. Next place the yoke_wireside en screw in place with a single Neutrik A-Screw-1-8. Now place the yokecover in the correct slot.
 
