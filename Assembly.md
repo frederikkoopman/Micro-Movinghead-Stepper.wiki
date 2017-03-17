@@ -21,7 +21,7 @@ Now place the last ICs (MAX485 and Atmega328p) in the IC sockets.
 ## Step 4: Prepare the led
 Cut 4 wires (black, red, green and blue) of 20cm. Make sure you use flexible wires of approximately 0,2 mm2, too big and it will not fit and to small the cable will get to warm. Solder the black wire to all the plusses (anode) or the common anode, the red, green and blue wire to minus (cathode) red, green and blue respectably, solder the wires in such a way that the wire go to one side of the star. Mount the led on the heatsink using the tape. The result should look something like this:
 
-![](https://github.com/frederikkoopman/Micro-Movinghead/blob/master/Wiki/images/LED.png?raw=true)
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/Wiki/images/LED.png?raw=true)
 
 As an option you can put a small amount of superglue, epoxy or any other hard glue on the wire right after the solder connection this make sure it will not break easily due to fatigue.
  
