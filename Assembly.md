@@ -6,8 +6,8 @@ I assume that you know how to solder. All components are labeled on the PCB so i
 * IC's do not need IC socket, however if you want to be able to update the atmega328p with newer versions of software it needs to be removable so an IC socket is necessary. Also the MAX485 can easily fail in case of power surges of the DMX line, therefore an IC socket for these IC is recommended
 * Bend IC connectors slightly inward
 * Do not use to tick solder and use solder with flux core
-* With the input PCB solder the header on the backside of the PCB.
-* With the tm1637 display de-solder the header and solder it back on the backside of the PCB with the pins going inwards.
+* **With the input PCB solder the header on the backside of the PCB.**
+* **With the tm1637 display de-solder the header and solder it back on the backside of the PCB with the pins going inwards.**
 
 More tips can be found on [here](https://learn.sparkfun.com/tutorials/how-to-solder---through-hole-soldering).
 
