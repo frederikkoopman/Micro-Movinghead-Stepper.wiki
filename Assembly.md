@@ -70,11 +70,16 @@ Place the yoke on the motor shaft. You know the drill.
 
 ![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/Body.jpg?raw=true)
 
-Now it's time to connect everything to the main PCB. In the picture below you can find where everything should be connected to.
+Now it's time to connect everything to the main PCB. In the pictures below you can find where everything should be connected to and how. For both sensor the polarity does not matter.
 
-Next place the PCB inside the mainbody and fix using 4x Neutrik A-Screw-1-8. Now place the cover on it and fix using again 4x Neutrik A-Screw-1-8.   
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/Connections.jpg?raw=true)
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/MainbodyConnections.jpg?raw=true)
 
-## Step 6: Optional truss couplerm
+Next place the PCB inside the mainbody and fix using 4x Neutrik A-Screw-1-8. 
+
+Now place the cover on it and fix using again 4x Neutrik A-Screw-1-8.   
+
+## Step 6: Optional truss coupler
 With the slideonfastner it is possible to connect a truss coupler to the Micro Movinghead. Simply place a M10 bolt in the slideonfastner and truss coupler and fasten. Next slide the slideonfastner into place on the Micro Movinghead.  There is no safety used however the Micro Movinghead is very light and the DMX cables will hold the weight in case of a fall. However professional use and use above people is not recommended.
 
 
