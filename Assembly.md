@@ -47,7 +47,7 @@ Next using a M2 tap make threads in the hole marked red below.
 
 Prepare the micro switch by soldering 2 wires to it on the NO and C port. Use the 18cm black and yellow wire. And mount the 1x2 female header.
 
-Now thread the connector of the stepper motor through its hole marked green above to the bottom of the yoke. Next thread the wires from the micro switch from the inside through the same hole. Next place the micro switch in the correct orientation in the yoke and fix using a M2x8 screw. Now thread the wire from the head in the same way you did with the micro switch. Now thread both the micro switch wires and the led wires to the bottom of the yoke. Again the result should look like in the pictures below.
+Now thread the connector of the stepper motor through its hole marked green above to the bottom of the yoke. Next thread the wires from the micro switch from the inside through the same hole. Next place the micro switch in the correct orientation in the yoke and fix using a M2x8 screw. Now thread the wire from the head in the same way you did with the micro switch. Now thread both the micro switch wires and the led wires to the bottom of the yoke and connect a NSR header on the led wires. Again the result should look like in the pictures below.
 
 ![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/YokeWires.jpg?raw=true)
 ![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/YokeMS.jpg?raw=true)
@@ -75,11 +75,21 @@ Now it's time to connect everything to the main PCB. In the pictures below you c
 ![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/Connections.jpg?raw=true)
 ![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/MainbodyConnections.jpg?raw=true)
 
+The Result should look like the picture below.
+
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/Wires.jpg?raw=true)
+
 Next place the PCB inside the mainbody and fix using 4x Neutrik A-Screw-1-8. 
 
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/BodyAssembled.jpg?raw=true)
+
 Now place the cover on it and fix using again 4x Neutrik A-Screw-1-8.   
+
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/MicroMH.jpg?raw=true)
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/MicroMH2.jpg?raw=true)
 
 ## Step 6: Optional truss coupler
 With the slideonfastner it is possible to connect a truss coupler to the Micro Movinghead. Simply place a M10 bolt in the slideonfastner and truss coupler and fasten. Next slide the slideonfastner into place on the Micro Movinghead.  There is no safety used however the Micro Movinghead is very light and the DMX cables will hold the weight in case of a fall. However professional use and use above people is not recommended.
 
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/MHTruss.jpg?raw=true)
 
