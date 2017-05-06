@@ -13,6 +13,7 @@ More tips can be found on [here](https://learn.sparkfun.com/tutorials/how-to-sol
 
 ## Step 2: Program the Atmega328p and bootload a new Atmega328p
 Now upload the software to the Arduino and remove the Atmega328p from the Arduino. This IC is ready for the PCB. To make your Arduino not useless you need to install a new boatloaded Atmega328p, There are more ways than one to do this. I will only tell one way I found the simplest to do. First get another Arduino Uno R3, this board does not need to have a removable IC (some Arduino from china use a SMD IC instead of the DIP-28). On this board upload the “ArduinoISP” (in Examples). Now set the programmer to “Arduino as ISP” (in Tools). Now connect to Arduinos as can been seen below.
+
 ![](https://cdn.sparkfun.com/assets/3/b/d/8/1/523b53bb757b7f01268b456a.jpg)
 (Source: https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader)
 
@@ -20,6 +21,7 @@ Now install a new Atmega328p on the empty board and click on “Burn Bootloader�
 
 ## Step 3: Install the ICs
 Now place the last ICs (MAX485 and Atmega328p) in the IC sockets. The results of the work so far should look like the image below.
+
 ![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/PCBs.jpg?raw=true)
 
 ## Step 4: Prepare the led
@@ -56,13 +58,23 @@ Next fix the motor with 2 M4x5 bolts and use the nuts at the motor side, they wi
 
 Prepare the other microswitch by soldering 2 wires to it on the NO and C port. Use the 10cm black and blue wires. And mount the 1x2 female header.
 
-Prepare the mainbody by placing and fixing the display and input PCB by using 5x M2x8 bolt and nuts. The bolt needs to come from the outside. Also make sure the display is the right side up. Now again using a M2 tap make threads in the hole fro the micro switch and fix the micro switch using an M2x8 bolt.
+Prepare the mainbody by placing and fixing the display and input PCB by using 5x M2x8 bolt and nuts. The bolt needs to come from the outside. Also make sure the display is the right side up. Now again using a M2 tap make threads in the hole for the micro switch and fix the micro switch using an M2x8 bolt. The result should look like below.
 
-Now thread all the wires coming out of the head through the hole. Mount the stepper motor using 2x M4x5 bolts. Make sure the wires from the Yoke have enough play since these will move. Place the yoke on the motor shaft and connect all the wiring, do not forget the display and the input PCB and make sure all the wires are connected correct.
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/Mainbody.jpg?raw=true)
 
-Next place the PCB inside the mainbody and fix using 4x Neutrik A-Screw-1-8. Now place the cover on it and fix using again 4x Neutrik A-Screw-1-8. 
+Now thread all the wires coming out of the Yoke through the hole. Mount the stepper motor using 2x M4x5 bolts. Make sure the wires from the Yoke come out on top of the stepper motor and have enough play since these will move. Again see below.
 
-## Step 6: Optional truss coupler
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/MainbodyWires.jpg?raw=true)
+
+Place the yoke on the motor shaft. You know the drill.
+
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/Body.jpg?raw=true)
+
+Now it's time to connect everything to the main PCB. In the picture below you can find where everything should be connected to.
+
+Next place the PCB inside the mainbody and fix using 4x Neutrik A-Screw-1-8. Now place the cover on it and fix using again 4x Neutrik A-Screw-1-8.   
+
+## Step 6: Optional truss couplerm
 With the slideonfastner it is possible to connect a truss coupler to the Micro Movinghead. Simply place a M10 bolt in the slideonfastner and truss coupler and fasten. Next slide the slideonfastner into place on the Micro Movinghead.  There is no safety used however the Micro Movinghead is very light and the DMX cables will hold the weight in case of a fall. However professional use and use above people is not recommended.
 
 
