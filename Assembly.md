@@ -49,7 +49,10 @@ Now thread the connector of the stepper motor through its hole marked green abov
 
 ![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/YokeWires.jpg?raw=true)
 ![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/YokeMS.jpg?raw=true)
-Next fix the motor with 2 M4x5 bolts and use the nuts at the motor side, they will lock against the casing of the motor. Now place the head on the motor shaft as far as it will go. The yoke is ready.
+
+Next fix the motor with 2 M4x5 bolts and use the nuts at the motor side, they will lock against the casing of the motor. Now place the head on the motor shaft as far as it will go. The yoke is ready, see picture below.
+
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/Yoke.jpg?raw=true)
 
 Prepare the other microswitch by soldering 2 wires to it on the NO and C port. Use the 10cm black and blue wires. And mount the 1x2 female header.
 
