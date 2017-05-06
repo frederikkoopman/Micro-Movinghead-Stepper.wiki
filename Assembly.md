@@ -19,7 +19,9 @@ Now upload the software to the Arduino and remove the Atmega328p from the Arduin
 Now install a new Atmega328p on the empty board and click on “Burn Bootloader” (in Tools) and wait for it to be ready. The board is now ready to be used as a normal Arduino again. **Do not forget to put the programmer back on “AVRISP mkII” when you are ready.**
 
 ## Step 3: Install the ICs
-Now place the last ICs (MAX485 and Atmega328p) in the IC sockets.
+Now place the last ICs (MAX485 and Atmega328p) in the IC sockets. The results of the work so far should look like the image below.
+![](https://github.com/frederikkoopman/Micro-Movinghead-Stepper/blob/master/wiki/images/PCBs.jpg?raw=true)
+
 ## Step 4: Prepare the led
 Cut 4 wires (black, red, green and blue) of 20cm. Make sure you use flexible wires of approximately 0,2 mm2, too big and it will not fit and to small the cable will get to warm. Solder the black wire to all the plusses (anode) or the common anode, the red, green and blue wire to minus (cathode) red, green and blue respectably, solder the wires in such a way that the wire go to one side of the star. Mount the led on the heatsink using the tape. The result should look something like this:
 
